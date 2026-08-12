@@ -1,0 +1,15 @@
+main {
+  display: flex;
+  justify-content: space-around;
+  background-color: rgb(197, 197, 197);
+}
+header {
+  width: 200vh;
+  height: 6vw;
+  background-color: rgb(185, 185, 185);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
